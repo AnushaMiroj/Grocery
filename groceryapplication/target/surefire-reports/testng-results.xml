@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-15T15:37:28 GMT" name="Suite" finished-at="2026-01-15T15:37:46 GMT" duration-ms="17230">
+    <groups>
+      <group name="smoke">
+        <method signature="LoginTest.ValidateUserLoginWithInvalidCredentials(java.lang.String,java.lang.String)[pri:4, instance:testscript.LoginTest@52f27fbd]" name="ValidateUserLoginWithInvalidCredentials" class="testscript.LoginTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-01-15T15:37:28 GMT" name="Test" finished-at="2026-01-15T15:37:46 GMT" duration-ms="17230">
+      <class name="testscript.LoginTest">
+        <test-method is-config="true" signature="initialisebrowser(java.lang.String)[pri:0, instance:testscript.LoginTest@52f27fbd]" started-at="2026-01-15T15:37:29 GMT" name="initialisebrowser" finished-at="2026-01-15T15:37:38 GMT" duration-ms="9074" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialisebrowser -->
+        <test-method signature="ValidateUserLoginWithInvalidCredentials(java.lang.String,java.lang.String)[pri:4, instance:testscript.LoginTest@52f27fbd]" started-at="2026-01-15T15:37:38 GMT" name="ValidateUserLoginWithInvalidCredentials" description="verify whether the user can login with invalid credentials" data-provider="loginProvider" finished-at="2026-01-15T15:37:38 GMT" duration-ms="860" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin22]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidateUserLoginWithInvalidCredentials -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.LoginTest@52f27fbd]" started-at="2026-01-15T15:37:38 GMT" name="driverQuit" finished-at="2026-01-15T15:37:38 GMT" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=ValidateUserLoginWithInvalidCredentials status=SUCCESS method=LoginTest.ValidateUserLoginWithInvalidCredentials(java.lang.String,java.lang.String)[pri:4, instance:testscript.LoginTest@52f27fbd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverQuit -->
+        <test-method is-config="true" signature="initialisebrowser(java.lang.String)[pri:0, instance:testscript.LoginTest@52f27fbd]" started-at="2026-01-15T15:37:38 GMT" name="initialisebrowser" finished-at="2026-01-15T15:37:45 GMT" duration-ms="6449" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialisebrowser -->
+        <test-method signature="ValidateUserLoginWithInvalidCredentials(java.lang.String,java.lang.String)[pri:4, instance:testscript.LoginTest@52f27fbd]" started-at="2026-01-15T15:37:45 GMT" name="ValidateUserLoginWithInvalidCredentials" description="verify whether the user can login with invalid credentials" data-provider="loginProvider" finished-at="2026-01-15T15:37:46 GMT" duration-ms="707" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidateUserLoginWithInvalidCredentials -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.LoginTest@52f27fbd]" started-at="2026-01-15T15:37:46 GMT" name="driverQuit" finished-at="2026-01-15T15:37:46 GMT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=ValidateUserLoginWithInvalidCredentials status=SUCCESS method=LoginTest.ValidateUserLoginWithInvalidCredentials(java.lang.String,java.lang.String)[pri:4, instance:testscript.LoginTest@52f27fbd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverQuit -->
+      </class> <!-- testscript.LoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
